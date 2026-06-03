@@ -1,0 +1,10 @@
+node_modules
+.next
+.env.local
+.env
+.git
+.gitignore
+README.md
+AGENTS.md
+CLAUDE.md
+*.md
